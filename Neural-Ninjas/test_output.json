@@ -1,0 +1,14 @@
+{
+  "classified": {
+    "classified": {
+      "other": {
+        "response": "<|endoftext|>{\"patient precaution\": \"Rest adequately, avoid exposure to aggravating factors, and hydrate well.\", \"ayurvedic medicine\": \"Turmeric milk prepared at home.\", \"food recommendation\": \"Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals.\""
+      }
+    },
+    "raw_data": {
+      "response": "<|endoftext|>{\"patient precaution\": \"Rest adequately, avoid exposure to aggravating factors, and hydrate well.\", \"ayurvedic medicine\": \"Turmeric milk prepared at home.\", \"food recommendation\": \"Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals.\""
+    }
+  },
+  "response": "<|endoftext|>{\"patient precaution\": \"Rest adequately, avoid exposure to aggravating factors, and hydrate well.\", \"ayurvedic medicine\": \"Turmeric milk prepared at home.\", \"food recommendation\": \"Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals.\"",
+  "success": true
+}

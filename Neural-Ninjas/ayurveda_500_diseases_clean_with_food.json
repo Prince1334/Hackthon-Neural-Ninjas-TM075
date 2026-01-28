@@ -1,0 +1,5002 @@
+[
+  {
+    "input": {
+      "disease": "Common Cold"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Influenza"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fever (Jwara)"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cough"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sore Throat"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Bronchitis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Asthma"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sinusitis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diarrhea (Atisara)"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dysentery"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Indigestion"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acidity"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Constipation"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Irritable Bowel Syndrome"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gastritis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Peptic Ulcer"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Vomiting"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Nausea"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Jaundice"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hepatitis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fatty Liver"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Piles"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Urinary Tract Infection"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Kidney Stones"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diabetes (Prameha)"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Obesity"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hypertension"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anemia"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Arthritis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Back Pain"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Migraine"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Insomnia"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anxiety"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Depression"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Skin Allergy"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eczema"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Psoriasis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acne"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fungal Infection"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hair Fall"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dandruff"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eye Strain"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Conjunctivitis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ear Infection"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Toothache"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mouth Ulcers"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Thyroid Imbalance"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "PCOS"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Menstrual Cramps"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Immunity"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Seasonal Fever"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heat Stroke"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dehydration"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gas and Bloating"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heartburn"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Palpitations"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "General Weakness"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malaria"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dengue"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chikungunya"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Typhoid"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cholera"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Food Poisoning"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Amoebiasis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Intestinal Worms"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Tuberculosis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chickenpox"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Measles"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mumps"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Whooping Cough"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Filaria"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ringworm"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Scabies"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Athlete’s Foot"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Candidiasis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Leucorrhea"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Male Infertility"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Female Infertility"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Morning Sickness"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Loss of Appetite"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malnutrition"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Osteoporosis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Muscle Weakness"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sprain"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fracture Recovery"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chronic Fatigue"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Energy"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Burning Sensation"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Excessive Sweating"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Body Odor"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Common Cold"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Influenza"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fever (Jwara)"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cough"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sore Throat"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Bronchitis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Asthma"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sinusitis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diarrhea (Atisara)"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dysentery"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Indigestion"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acidity"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Constipation"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Irritable Bowel Syndrome"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gastritis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Peptic Ulcer"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Vomiting"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Nausea"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Jaundice"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hepatitis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fatty Liver"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Piles"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Urinary Tract Infection"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Kidney Stones"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diabetes (Prameha)"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Obesity"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hypertension"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anemia"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Arthritis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Back Pain"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Migraine"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Insomnia"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anxiety"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Depression"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Skin Allergy"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eczema"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Psoriasis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acne"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fungal Infection"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hair Fall"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dandruff"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eye Strain"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Conjunctivitis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ear Infection"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Toothache"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mouth Ulcers"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Thyroid Imbalance"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "PCOS"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Menstrual Cramps"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Immunity"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Seasonal Fever"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heat Stroke"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dehydration"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gas and Bloating"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heartburn"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Palpitations"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "General Weakness"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malaria"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dengue"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chikungunya"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Typhoid"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cholera"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Food Poisoning"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Amoebiasis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Intestinal Worms"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Tuberculosis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chickenpox"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Measles"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mumps"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Whooping Cough"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Filaria"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ringworm"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Scabies"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Athlete’s Foot"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Candidiasis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Leucorrhea"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Male Infertility"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Female Infertility"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Morning Sickness"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Loss of Appetite"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malnutrition"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Osteoporosis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Muscle Weakness"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sprain"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fracture Recovery"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chronic Fatigue"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Energy"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Burning Sensation"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Excessive Sweating"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Body Odor"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Common Cold"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Influenza"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fever (Jwara)"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cough"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sore Throat"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Bronchitis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Asthma"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sinusitis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diarrhea (Atisara)"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dysentery"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Indigestion"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acidity"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Constipation"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Irritable Bowel Syndrome"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gastritis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Peptic Ulcer"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Vomiting"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Nausea"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Jaundice"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hepatitis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fatty Liver"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Piles"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Urinary Tract Infection"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Kidney Stones"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diabetes (Prameha)"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Obesity"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hypertension"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anemia"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Arthritis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Back Pain"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Migraine"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Insomnia"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anxiety"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Depression"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Skin Allergy"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eczema"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Psoriasis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acne"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fungal Infection"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hair Fall"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dandruff"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eye Strain"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Conjunctivitis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ear Infection"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Toothache"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mouth Ulcers"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Thyroid Imbalance"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "PCOS"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Menstrual Cramps"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Immunity"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Seasonal Fever"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heat Stroke"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dehydration"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gas and Bloating"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heartburn"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Palpitations"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "General Weakness"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malaria"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dengue"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chikungunya"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Typhoid"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cholera"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Food Poisoning"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Amoebiasis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Intestinal Worms"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Tuberculosis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chickenpox"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Measles"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mumps"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Whooping Cough"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Filaria"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ringworm"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Scabies"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Athlete’s Foot"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Candidiasis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Leucorrhea"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Male Infertility"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Female Infertility"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Morning Sickness"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Loss of Appetite"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malnutrition"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Osteoporosis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Muscle Weakness"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sprain"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fracture Recovery"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chronic Fatigue"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Energy"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Burning Sensation"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Excessive Sweating"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Body Odor"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Common Cold"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Influenza"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fever (Jwara)"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cough"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sore Throat"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Bronchitis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Asthma"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sinusitis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diarrhea (Atisara)"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dysentery"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Indigestion"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acidity"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Constipation"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Irritable Bowel Syndrome"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gastritis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Peptic Ulcer"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Vomiting"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Nausea"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Jaundice"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hepatitis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fatty Liver"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Piles"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Urinary Tract Infection"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Kidney Stones"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diabetes (Prameha)"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Obesity"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hypertension"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anemia"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Arthritis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Back Pain"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Migraine"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Insomnia"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anxiety"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Depression"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Skin Allergy"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eczema"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Psoriasis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acne"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fungal Infection"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hair Fall"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dandruff"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eye Strain"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Conjunctivitis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ear Infection"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Toothache"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mouth Ulcers"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Thyroid Imbalance"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "PCOS"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Menstrual Cramps"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Immunity"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Seasonal Fever"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heat Stroke"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dehydration"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gas and Bloating"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heartburn"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Palpitations"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "General Weakness"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malaria"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dengue"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chikungunya"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Typhoid"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cholera"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Food Poisoning"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Amoebiasis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Intestinal Worms"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Tuberculosis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chickenpox"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Measles"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mumps"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Whooping Cough"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Filaria"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ringworm"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Scabies"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Athlete’s Foot"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Candidiasis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Leucorrhea"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Male Infertility"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Female Infertility"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Morning Sickness"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Loss of Appetite"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malnutrition"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Osteoporosis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Muscle Weakness"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sprain"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fracture Recovery"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chronic Fatigue"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Energy"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Burning Sensation"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Excessive Sweating"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Body Odor"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Common Cold"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Influenza"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fever (Jwara)"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cough"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sore Throat"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Bronchitis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Asthma"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sinusitis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diarrhea (Atisara)"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dysentery"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Indigestion"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acidity"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Constipation"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Irritable Bowel Syndrome"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gastritis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Peptic Ulcer"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Vomiting"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Nausea"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Jaundice"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hepatitis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fatty Liver"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Piles"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Urinary Tract Infection"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Kidney Stones"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diabetes (Prameha)"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Obesity"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hypertension"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anemia"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Arthritis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Back Pain"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Migraine"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Insomnia"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anxiety"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Depression"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Skin Allergy"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eczema"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Psoriasis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acne"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fungal Infection"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hair Fall"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dandruff"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eye Strain"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Conjunctivitis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ear Infection"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Toothache"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mouth Ulcers"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Thyroid Imbalance"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "PCOS"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Menstrual Cramps"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Immunity"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Seasonal Fever"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heat Stroke"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dehydration"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gas and Bloating"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Heartburn"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Palpitations"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "General Weakness"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malaria"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dengue"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chikungunya"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Typhoid"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cholera"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Food Poisoning"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Amoebiasis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Intestinal Worms"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Tuberculosis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chickenpox"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Measles"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mumps"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Whooping Cough"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Filaria"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ringworm"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Scabies"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Athlete’s Foot"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Candidiasis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Leucorrhea"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Male Infertility"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Female Infertility"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Morning Sickness"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Loss of Appetite"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Malnutrition"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Osteoporosis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Muscle Weakness"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sprain"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fracture Recovery"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Chronic Fatigue"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Energy"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Burning Sensation"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Excessive Sweating"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Body Odor"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Common Cold"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Influenza"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fever (Jwara)"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Cough"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sore Throat"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Bronchitis"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Asthma"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Sinusitis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diarrhea (Atisara)"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dysentery"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Indigestion"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acidity"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Constipation"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Irritable Bowel Syndrome"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Gastritis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Peptic Ulcer"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Vomiting"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Nausea"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Jaundice"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hepatitis"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fatty Liver"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Piles"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Urinary Tract Infection"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Kidney Stones"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Diabetes (Prameha)"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Obesity"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hypertension"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anemia"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Arthritis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Back Pain"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Migraine"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Insomnia"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Anxiety"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Depression"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Skin Allergy"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eczema"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Psoriasis"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Acne"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Fungal Infection"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Hair Fall"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Dandruff"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Eye Strain"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Conjunctivitis"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "Ear Infection"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Toothache"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Mouth Ulcers"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Giloy and tulsi decoction once daily.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  },
+  {
+    "input": {
+      "disease": "Thyroid Imbalance"
+    },
+    "output": {
+      "patient precaution": "Maintain hygiene, take adequate rest, and follow a balanced routine.",
+      "ayurvedic medicine": "Turmeric milk prepared at home.",
+      "food recommendation": "Warm freshly cooked food like rice porridge, vegetable soup, and herbal teas."
+    }
+  },
+  {
+    "input": {
+      "disease": "PCOS"
+    },
+    "output": {
+      "patient precaution": "Avoid triggers, ensure proper hydration, and get enough sleep.",
+      "ayurvedic medicine": "Triphala powder with warm water at night.",
+      "food recommendation": "Light, easily digestible meals such as khichdi, boiled vegetables, and buttermilk."
+    }
+  },
+  {
+    "input": {
+      "disease": "Menstrual Cramps"
+    },
+    "output": {
+      "patient precaution": "Follow a light diet, avoid stress, and maintain cleanliness.",
+      "ayurvedic medicine": "Ashwagandha mixed with warm milk.",
+      "food recommendation": "Fresh fruits, steamed vegetables, whole grains, and adequate warm fluids."
+    }
+  },
+  {
+    "input": {
+      "disease": "Low Immunity"
+    },
+    "output": {
+      "patient precaution": "Rest adequately, avoid exposure to aggravating factors, and hydrate well.",
+      "ayurvedic medicine": "Neem and amla decoction.",
+      "food recommendation": "Avoid oily, spicy, and junk food; prefer home-cooked sattvic meals."
+    }
+  }
+]
